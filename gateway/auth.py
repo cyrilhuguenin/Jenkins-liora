@@ -6,7 +6,7 @@ from conf import settings
 from exceptions import AuthTokenMissing, AuthTokenExpired, AuthTokenCorrupted
 
 
-SECRET_KEY = 'CHANGE-ME-SECRET-KEY'
+SECRET_KEY = 'xxxxxxxxxxxxxxxxx'
 ALGORITHM = 'HS256'
 
 
